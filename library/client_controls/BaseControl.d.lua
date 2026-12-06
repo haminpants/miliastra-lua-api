@@ -248,7 +248,7 @@ function ClientUIBaseControl:SetAnchoredPosition(x, y) end
 ---
 ---**See:**
 ---- [ClientUIBaseControl.GetSiblingIndex](https://haminpants.github.io/miliastra-lua-api/class/ClientUIBaseControl.html#ClientUIBaseControl:GetSiblingIndex) for detailed sibling-index behavior.
----@return boolean unknown # Always true?
+---@return boolean success # Whether the sibling index was changed successfully.
 function ClientUIBaseControl:SetAsFirstSibling() end
 
 ---Sets the Client Control as the last child (greatest index) of its parent.
@@ -257,7 +257,7 @@ function ClientUIBaseControl:SetAsFirstSibling() end
 ---
 ---**See:**
 ---- [ClientUIBaseControl.GetSiblingIndex](https://haminpants.github.io/miliastra-lua-api/class/ClientUIBaseControl.html#ClientUIBaseControl:GetSiblingIndex) for detailed sibling-index behavior.
----@return boolean unknown # Always true?
+---@return boolean success # Whether the sibling index was changed successfully.
 function ClientUIBaseControl:SetAsLastSibling() end
 
 ---Sets the controller navigation mode for a specific navigation direction.
