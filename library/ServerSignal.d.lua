@@ -70,6 +70,7 @@ function ServerSignal:AddIntList(values) end
 
 ---Appends a parameter to the Server Signal instance.
 ---- Behavior for unexpected type values are documented in the add function for the corresponding type.
+---- Throws an error if a PlayerCredential or PlayerCredentialList is provided.
 ---
 ---**See:**
 ---- [Enum.ParamType](https://haminpants.github.io/miliastra-lua-api/class/Enum.ParamType.html) for all parameter types.
