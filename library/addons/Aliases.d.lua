@@ -17,6 +17,7 @@
 ---|"Enums"
 ---|"Enum"
 ---|"EnumItem"
+---|"PlayerCredential"
 ---|"ClientUIContainerControl"
 ---|"ClientUITextBoxControl"
 ---|"ClientUITextWindowControl"
