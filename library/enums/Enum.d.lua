@@ -398,6 +398,9 @@ Enum.KeyEventType = {}
 ---@field CharacterSkill2Key EnumItem.KeyboardKeyCode # Default Keybind: `Q`
 ---@field CharacterSkill3Key EnumItem.KeyboardKeyCode # Default Keybind: `R`
 ---@field CharacterSkill4Key EnumItem.KeyboardKeyCode # Default Keybind: `T`
+---@field InventoryKey EnumItem.KeyboardKeyCode # Default Keybind: `B`
+---@field EquipmentKey EnumItem.KeyboardKeyCode # Default Keybind: `C`
+---@field MapKey EnumItem.KeyboardKeyCode # Default Keybind: `M`
 ---@field None EnumItem.KeyboardKeyCode # None
 Enum.KeyboardKeyCode = {}
 
