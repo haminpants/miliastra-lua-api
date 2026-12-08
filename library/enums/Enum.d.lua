@@ -231,6 +231,9 @@ Enum.ImageType = {}
 ---@field KeyboardCharacterSkill2KeyDown EnumItem.KeyEventType # Default Keybind: `Q`
 ---@field KeyboardCharacterSkill3KeyDown EnumItem.KeyEventType # Default Keybind: `R`
 ---@field KeyboardCharacterSkill4KeyDown EnumItem.KeyEventType # Default Keybind: `T`
+---@field KeyboardInventoryKeyDown EnumItem.KeyEventType # Default Keybind: `B`
+---@field KeyboardEquipmentKeyDown EnumItem.KeyEventType # Default Keybind: `C`
+---@field KeyboardMapKeyDown EnumItem.KeyEventType # Default Keybind: `M`
 ---@field KeyboardCraftspersonKey1Up EnumItem.KeyEventType # Default Keybind: `1`
 ---@field KeyboardCraftspersonKey2Up EnumItem.KeyEventType # Default Keybind: `2`
 ---@field KeyboardCraftspersonKey3Up EnumItem.KeyEventType # Default Keybind: `3`
@@ -289,6 +292,9 @@ Enum.ImageType = {}
 ---@field KeyboardCharacterSkill2KeyUp EnumItem.KeyEventType # Default Keybind: `Q`
 ---@field KeyboardCharacterSkill3KeyUp EnumItem.KeyEventType # Default Keybind: `R`
 ---@field KeyboardCharacterSkill4KeyUp EnumItem.KeyEventType # Default Keybind: `T`
+---@field KeyboardInventoryKeyUp EnumItem.KeyEventType # Default Keybind: `B`
+---@field KeyboardEquipmentKeyUp EnumItem.KeyEventType # Default Keybind: `C`
+---@field KeyboardMapKeyUp EnumItem.KeyEventType # Default Keybind: `M`
 ---@field ControllerCraftspersonKey1Down EnumItem.KeyEventType # Default Keybind: `D-pad Left`
 ---@field ControllerCraftspersonKey2Down EnumItem.KeyEventType # Default Keybind: `D-pad Down`
 ---@field ControllerCraftspersonKey3Down EnumItem.KeyEventType # Default Keybind: `Left Trigger`
