@@ -448,6 +448,8 @@ Enum.LanguageType = {}
 ---@field StringList EnumItem.ParamType # Expects a sequence of strings.
 ---@field Vector3 EnumItem.ParamType # Expects a table with fields x, y, and z.
 ---@field Vector3List EnumItem.ParamType # Expects a sequence of tables, each with fields x, y, and z.
+---@field PlayerCredential EnumItem.ParamType # Cannot be sent from Client Scripts.
+---@field PlayerCredentialList EnumItem.ParamType # Cannot be sent from Client Scripts.
 Enum.ParamType = {}
 
 ---@class Enum.ScrollAlignType
