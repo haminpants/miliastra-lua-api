@@ -55,11 +55,13 @@
 ---| string
 ---| table
 ---| Vector3
+---| PlayerCredential
 ---| boolean[]
 ---| number[]
 ---| string[]
 ---| table[]
 ---| Vector3[]
+---| PlayerCredential[]
 
 ---Expects a number that represents a percentage in decimal form (unbound).
 ---
