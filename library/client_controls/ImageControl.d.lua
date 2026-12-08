@@ -13,6 +13,8 @@
 ---(Read/Write) Whether masking is enabled.
 ---@field enableMask boolean
 ---(Read/Write) Whether soft edge is enabled.
+---@field hideImageWhenMasked boolean
+---(Read/Write) Whether to prevent image rendering when masking is enabled.
 ---@field enableSoftEdge boolean
 ---(Read/Write) The soft edge mode.
 ---@field softEdgeMode EnumItem.ImageMaskSoftEdgeMode
