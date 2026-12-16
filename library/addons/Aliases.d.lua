@@ -4,61 +4,64 @@
 ---
 ---*Aliases are not a feature of the Miliastra Wonderland Lua API; they are defined to aid development.*
 ---@alias ApiType
----|"nil"
----|"boolean"
----|"number"
----|"string"
----|"function"
----|"table"
----|"Script"
----|"Tween"
----|"TweenSequence"
----|"ServerSignal"
----|"Enums"
----|"Enum"
----|"EnumItem"
----|"ClientUIContainerControl"
----|"ClientUITextBoxControl"
----|"ClientUITextWindowControl"
----|"ClientUIImageControl"
----|"ClientUIAnimationControl"
----|"ClientUIFullscreenAnimationControl"
----|"ClientUIPresetButtonControl"
----|"ClientUIKeyHintControl"
----|"ClientUICursorEventAreaControl"
----|"ClientUIGridScrollerControl"
----|"ClientUIReferenceControl"
+---| "nil"
+---| "boolean"
+---| "number"
+---| "string"
+---| "function"
+---| "table"
+---| "Script"
+---| "Tween"
+---| "TweenSequence"
+---| "ServerSignal"
+---| "Enums"
+---| "Enum"
+---| "EnumItem"
+---| "PlayerCredential"
+---| "ClientUIContainerControl"
+---| "ClientUITextBoxControl"
+---| "ClientUITextWindowControl"
+---| "ClientUIImageControl"
+---| "ClientUIAnimationControl"
+---| "ClientUIFullscreenAnimationControl"
+---| "ClientUIPresetButtonControl"
+---| "ClientUIKeyHintControl"
+---| "ClientUICursorEventAreaControl"
+---| "ClientUIGridScrollerControl"
+---| "ClientUIReferenceControl"
 
 ---Encapsulates all Client Control types that are returned by functions and fields that reference Client Controls.
 ---
 ---*Aliases are not a feature of the Miliastra Wonderland Lua API; they are defined to aid development.*
 ---@alias ClientControlType
----|ClientUIAnimationControl
----|ClientUIContainerControl
----|ClientUICursorEventAreaControl
----|ClientUIFullscreenAnimationControl
----|ClientUIGridScrollerControl
----|ClientUIImageControl
----|ClientUIKeyHintControl
----|ClientUIPresetButtonControl
----|ClientUIReferenceControl
----|ClientUITextBoxControl
----|ClientUITextWindowControl
+---| ClientUIAnimationControl
+---| ClientUIContainerControl
+---| ClientUICursorEventAreaControl
+---| ClientUIFullscreenAnimationControl
+---| ClientUIGridScrollerControl
+---| ClientUIImageControl
+---| ClientUIKeyHintControl
+---| ClientUIPresetButtonControl
+---| ClientUIReferenceControl
+---| ClientUITextBoxControl
+---| ClientUITextWindowControl
 
 ---Encapsulates the data types that are returned by the server.
 ---
 ---*Aliases are not a feature of the Miliastra Wonderland Lua API; they are defined to aid development.*
 ---@alias ServerDataType
----|boolean
----|number
----|string
----|table
----|Vector3
----|boolean[]
----|number[]
----|string[]
----|table[]
----|Vector3[]
+---| boolean
+---| number
+---| string
+---| table
+---| Vector3
+---| PlayerCredential
+---| boolean[]
+---| number[]
+---| string[]
+---| table[]
+---| Vector3[]
+---| PlayerCredential[]
 
 ---Expects a number that represents a percentage in decimal form (unbound).
 ---

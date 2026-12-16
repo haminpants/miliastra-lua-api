@@ -231,6 +231,9 @@ Enum.ImageType = {}
 ---@field KeyboardCharacterSkill2KeyDown EnumItem.KeyEventType # Default Keybind: `Q`
 ---@field KeyboardCharacterSkill3KeyDown EnumItem.KeyEventType # Default Keybind: `R`
 ---@field KeyboardCharacterSkill4KeyDown EnumItem.KeyEventType # Default Keybind: `T`
+---@field KeyboardInventoryKeyDown EnumItem.KeyEventType # Default Keybind: `B`
+---@field KeyboardEquipmentKeyDown EnumItem.KeyEventType # Default Keybind: `C`
+---@field KeyboardMapKeyDown EnumItem.KeyEventType # Default Keybind: `M`
 ---@field KeyboardCraftspersonKey1Up EnumItem.KeyEventType # Default Keybind: `1`
 ---@field KeyboardCraftspersonKey2Up EnumItem.KeyEventType # Default Keybind: `2`
 ---@field KeyboardCraftspersonKey3Up EnumItem.KeyEventType # Default Keybind: `3`
@@ -289,6 +292,9 @@ Enum.ImageType = {}
 ---@field KeyboardCharacterSkill2KeyUp EnumItem.KeyEventType # Default Keybind: `Q`
 ---@field KeyboardCharacterSkill3KeyUp EnumItem.KeyEventType # Default Keybind: `R`
 ---@field KeyboardCharacterSkill4KeyUp EnumItem.KeyEventType # Default Keybind: `T`
+---@field KeyboardInventoryKeyUp EnumItem.KeyEventType # Default Keybind: `B`
+---@field KeyboardEquipmentKeyUp EnumItem.KeyEventType # Default Keybind: `C`
+---@field KeyboardMapKeyUp EnumItem.KeyEventType # Default Keybind: `M`
 ---@field ControllerCraftspersonKey1Down EnumItem.KeyEventType # Default Keybind: `D-pad Left`
 ---@field ControllerCraftspersonKey2Down EnumItem.KeyEventType # Default Keybind: `D-pad Down`
 ---@field ControllerCraftspersonKey3Down EnumItem.KeyEventType # Default Keybind: `Left Trigger`
@@ -398,6 +404,9 @@ Enum.KeyEventType = {}
 ---@field CharacterSkill2Key EnumItem.KeyboardKeyCode # Default Keybind: `Q`
 ---@field CharacterSkill3Key EnumItem.KeyboardKeyCode # Default Keybind: `R`
 ---@field CharacterSkill4Key EnumItem.KeyboardKeyCode # Default Keybind: `T`
+---@field InventoryKey EnumItem.KeyboardKeyCode # Default Keybind: `B`
+---@field EquipmentKey EnumItem.KeyboardKeyCode # Default Keybind: `C`
+---@field MapKey EnumItem.KeyboardKeyCode # Default Keybind: `M`
 ---@field None EnumItem.KeyboardKeyCode # None
 Enum.KeyboardKeyCode = {}
 
@@ -439,6 +448,8 @@ Enum.LanguageType = {}
 ---@field StringList EnumItem.ParamType # Expects a sequence of strings.
 ---@field Vector3 EnumItem.ParamType # Expects a table with fields x, y, and z.
 ---@field Vector3List EnumItem.ParamType # Expects a sequence of tables, each with fields x, y, and z.
+---@field PlayerCredential EnumItem.ParamType # Cannot be sent from Client Scripts.
+---@field PlayerCredentialList EnumItem.ParamType # Cannot be sent from Client Scripts.
 Enum.ParamType = {}
 
 ---@class Enum.ScrollAlignType
